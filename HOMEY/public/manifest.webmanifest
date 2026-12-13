@@ -1,0 +1,10 @@
+{
+  "name": "HOMEY — семейный планер",
+  "short_name": "HOMEY",
+  "description": "Семейный планер для меню, покупок и домашних дел",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f4ed",
+  "theme_color": "#f5f4ed",
+  "icons": [{"src": "/homey-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

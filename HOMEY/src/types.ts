@@ -1,0 +1,9 @@
+export type Tab = "home" | "menu" | "children" | "recipes" | "products" | "shopping" | "homecare" | "family";
+export type Meal = { id:string; day:string; slot:string; title:string; category:string; servings:number; ingredients:string; notes:string };
+export type Child = { id:string; name:string; birthday:string; notes:string; foods:string };
+export type Recipe = { id:string; title:string; category:string; ingredients:string; steps:string; age:string };
+export type ShoppingItem = { id:string; name:string; amount:string; checked:boolean; source:string };
+export type Product = { id:string; name:string; category:string; unit:string; amount:string; barcode?:string; calories?:number; protein?:number; fat?:number; carbs?:number; note?:string };
+export type Task = { id:string; title:string; due:string; done:boolean; assignee:string };
+export type Delivery = { id:string; title:string; date:string; time:string; status:string };
+export type HomeyData = { familyName:string; adults:string; children:Child[]; meals:Meal[]; recipes:Recipe[]; products:Product[]; shopping:ShoppingItem[]; tasks:Task[]; deliveries:Delivery[] };
